@@ -12,3 +12,4 @@ Write out the features that should be added in next iteration of work here.
 - Platform specific features
     - Windows: notification area
     - OSX: title bar
+- OSX: Metal context https://developer.apple.com/metal/
